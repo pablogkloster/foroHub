@@ -1,0 +1,1 @@
+ALTER TABLE topicos ADD ultima_actualizacion DATETIME;
